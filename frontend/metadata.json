@@ -1,0 +1,6 @@
+{
+  "name": "Escala.io",
+  "description": "Plataforma SaaS inteligente que conecta empresas de food service a profissionais extras de forma ágil, segura e digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
