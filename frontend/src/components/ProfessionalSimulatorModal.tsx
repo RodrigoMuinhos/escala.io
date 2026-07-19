@@ -38,37 +38,15 @@ import {
   Home,
 } from "lucide-react";
 
-// Custom high-fidelity brand Logo component
+// Official logo (shared asset from /public/logo.png)
 const EscalaLogo = ({ className = "w-28 h-12", dark = false }) => (
-  <svg
-    className={className}
-    viewBox="0 0 160 80"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-  >
-    <g transform="translate(10, 0)">
-      <path
-        d="M50 20 H90 C98.3 20 105 26.7 105 35 C105 37.8 102.8 40 100 40 H50"
-        stroke={dark ? "#042E22" : "white"}
-        strokeWidth="10"
-        strokeLinecap="round"
-      />
-      <path
-        d="M55 40 H95"
-        stroke="#F44B7E"
-        strokeWidth="10"
-        strokeLinecap="round"
-      />
-      <path
-        d="M50 60 H90 C98.3 60 105 53.3 105 45 C105 42.2 102.8 40 100 40"
-        stroke={dark ? "#042E22" : "white"}
-        strokeWidth="10"
-        strokeLinecap="round"
-      />
-      <circle cx="35" cy="40" r="5" fill="#F44B7E" />
-      <circle cx="35" cy="55" r="5" fill={dark ? "#042E22" : "white"} />
-    </g>
-  </svg>
+  <img
+    src="/logo.png"
+    alt="Logo Escala.io"
+    className={`${className} ${dark ? "" : ""} object-contain`}
+    loading="eager"
+    decoding="async"
+  />
 );
 
 interface Vacancy {

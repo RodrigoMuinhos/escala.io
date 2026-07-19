@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 interface LogoProps {
   className?: string;
@@ -8,13 +8,16 @@ interface LogoProps {
 }
 
 export default function Logo({
-  className = '',
+  className = "",
   size = 36,
   showText = true,
-  textColorClass = 'text-slate-900'
+  textColorClass = "text-slate-900",
 }: LogoProps) {
   return (
-    <div className={`flex items-center gap-2.5 group ${className}`} id="escala-logo">
+    <div
+      className={`flex items-center gap-2.5 group ${className}`}
+      id="escala-logo"
+    >
       <img
         src="/logo.png"
         alt="Logo Escala.io"
@@ -26,7 +29,9 @@ export default function Logo({
       />
 
       {showText && (
-        <span className={`text-xl font-display font-bold tracking-tight ${textColorClass}`}>
+        <span
+          className={`text-xl font-display font-bold tracking-tight ${textColorClass}`}
+        >
           Escala<span className="text-brand-light">.io</span>
         </span>
       )}
