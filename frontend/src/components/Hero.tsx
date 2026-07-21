@@ -39,7 +39,7 @@ export default function Hero({ onOpenDemo, onOpenSimulator, onOpenProfessionalSi
             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-brand-soft border border-brand-light/20 text-brand-dark text-xs font-semibold"
           >
             <Sparkles className="w-3.5 h-3.5 text-brand-light animate-pulse" />
-            <span>Gestão de freelancers para restaurantes</span>
+            <span>Gestão de equipes extras para estabelecimentos</span>
           </motion.div>
 
           <motion.h1
@@ -48,7 +48,7 @@ export default function Hero({ onOpenDemo, onOpenSimulator, onOpenProfessionalSi
             transition={{ duration: 0.6, delay: 0.1 }}
             className="text-4xl md:text-5xl xl:text-6xl font-display font-bold text-slate-900 leading-[1.1] tracking-tight"
           >
-            Encontre, escolha e gerencie <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-dark to-brand-light">freelancers de cozinha</span> em um só lugar.
+            Encontre e gerencie <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-dark to-brand-light">freelancers para diferentes funções, setores e demandas</span> da sua operação.
           </motion.h1>
 
           <motion.div
