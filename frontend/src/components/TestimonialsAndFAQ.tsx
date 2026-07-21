@@ -9,25 +9,25 @@ export default function TestimonialsAndFAQ() {
   const faqs: FaqItem[] = [
     {
       question:
-        "Como a Escala.io garante a segurança jurídica do meu restaurante?",
+        "Como a Escala.io ajuda na organização documental?",
       answer:
-        "Para cada turno realizado, nossa plataforma gera automaticamente um Termo de Prestação de Serviços Autônomos de Staff Extra Individualizado, que é aceito e assinado digitalmente pelo profissional dentro do aplicativo antes de iniciar o turno. Além disso, controlamos eletronicamente as regras de frequência semanal de cada trabalhador, alertando e bloqueando convocações que possam caracterizar habitualidade ou vínculo empregatício de acordo com a CLT.",
+        "A plataforma mantém os dados do turno, os aceites e os registros operacionais organizados. Esses registros apoiam a gestão e a rastreabilidade, mas não eliminam riscos nem substituem a orientação jurídica e contábil adequada ao modelo de contratação do restaurante.",
     },
     {
       question:
-        "Qual o tempo médio de atendimento para preenchimento de vagas extras?",
+        "Em quanto tempo uma vaga pode ser preenchida?",
       answer:
-        "Nosso tempo médio para preencher uma vaga publicada é de apenas 11 minutos. Isso é possível porque nossa plataforma dispara notificações inteligentes via push e WhatsApp direcionadas apenas para os profissionais compatíveis ativos na região do seu restaurante que possuem qualificações compatíveis.",
+        "O prazo varia conforme função, localização, valor, antecedência e disponibilidade dos profissionais. A Escala.io concentra a divulgação e as candidaturas para que o gestor acompanhe o preenchimento sem fazer contatos individuais.",
     },
     {
       question: "Como funciona o controle de presença por geolocalização?",
       answer:
-        "O profissional só consegue efetuar o check-in de início de expediente ou check-out de término de turno quando o GPS de seu celular estiver autenticado dentro de um raio georreferenciado (geofencing) configurado para o endereço do seu estabelecimento. Isso garante precisão absoluta no cálculo de horas contratadas e zera fraudes de ponto.",
+        "O registro de entrada e saída pode usar a localização do celular no endereço configurado para o estabelecimento. O gestor recebe data, horário e localização para conferir a presença e tratar eventuais divergências.",
     },
     {
       question: "Quais funções profissionais estão disponíveis na base?",
       answer:
-        "Temos uma base altamente diversificada composta por garçons, cumins, bartenders, barmans, cozinheiros, auxiliares de cozinha, chapeiros, churrasqueiros, stewards/copeiros (limpeza de louças e cozinhas), recepcionistas de salão, camareiras, arrumadores e auxiliares de limpeza geral.",
+        "A plataforma pode organizar perfis como cozinheiros, auxiliares de cozinha, copeiros, garçons, atendentes e outras funções de apoio. A disponibilidade de candidatos depende da região e do momento da publicação.",
     },
     {
       question: "Existe carência ou fidelidade na contratação dos planos?",

@@ -21,21 +21,18 @@ export default function Header({ onOpenDemo, onOpenSimulator, onOpenProfessional
   }, []);
 
   const navLinks = [
-    { name: 'O Problema', href: '#problema' },
-    { name: 'A Solução', href: '#solucao' },
+    { name: 'Desafios', href: '#problema' },
     { name: 'Como Funciona', href: '#como-funciona' },
     { name: 'Aplicativos', href: '#aplicativos' },
-    { name: 'Diferenciais', href: '#diferenciais' },
-    { name: 'Indicadores', href: '#indicadores' },
-    { name: 'Casos de Uso', href: '#casos-de-uso' },
-    { name: 'Planos', href: '#planos' },
+    { name: 'Recursos', href: '#funcionalidades' },
+    { name: 'Dúvidas', href: '#faq' },
   ];
 
   const desktopNavLinks = [
+    { name: 'Desafios', href: '#problema' },
     { name: 'Como Funciona', href: '#como-funciona' },
-    { name: 'Diferenciais', href: '#diferenciais' },
-    { name: 'Indicadores', href: '#indicadores' },
-    { name: 'Planos', href: '#planos' },
+    { name: 'Recursos', href: '#funcionalidades' },
+    { name: 'Dúvidas', href: '#faq' },
   ];
 
   return (

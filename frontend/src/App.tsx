@@ -2,16 +2,10 @@ import React, { useState } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import Problem from './components/Problem';
-import Solution from './components/Solution';
 import HowItWorks from './components/HowItWorks';
 import ProfessionalApp from './components/ProfessionalApp';
 import CompanyPlatform from './components/CompanyPlatform';
 import Features from './components/Features';
-import Differentiators from './components/Differentiators';
-import Indicators from './components/Indicators';
-import UseCases from './components/UseCases';
-import SecurityAndIntegrations from './components/SecurityAndIntegrations';
-import BusinessModel from './components/BusinessModel';
 import TestimonialsAndFAQ from './components/TestimonialsAndFAQ';
 import CTASection from './components/CTASection';
 import Footer from './components/Footer';
@@ -53,40 +47,22 @@ export default function App() {
       {/* 3. The Problem with chart */}
       <Problem />
 
-      {/* 4. Circular Infographic Solution */}
-      <Solution />
-
-      {/* 5. How It Works Timeline */}
+      {/* 4. How It Works Timeline */}
       <HowItWorks />
 
-      {/* 6. Professional Mobile App Showcase */}
-      <ProfessionalApp />
-
-      {/* 7. Company SaaS Platform Showcase */}
+      {/* 5. Company dashboard */}
       <CompanyPlatform onOpenSimulator={handleOpenSimulator} />
 
-      {/* 8. Grid 4x4 of Features */}
+      {/* 6. Professional app */}
+      <ProfessionalApp />
+
+      {/* 7. Core features */}
       <Features />
 
-      {/* 9. Bento Grid Differentiators */}
-      <Differentiators />
-
-      {/* 10. Indicators & Growth Statistics */}
-      <Indicators />
-
-      {/* 11. Custom Use Cases */}
-      <UseCases />
-
-      {/* 12. Security & Compliance & Integrations */}
-      <SecurityAndIntegrations />
-
-      {/* 13. Business Model Pricing Matrix */}
-      <BusinessModel onOpenDemo={handleOpenDemo} />
-
-      {/* 14. Testimonials & FAQ Accordion */}
+      {/* 8. FAQ */}
       <TestimonialsAndFAQ />
 
-      {/* 15. High Impact CTA Banner */}
+      {/* 9. CTA */}
       <CTASection onOpenDemo={handleOpenDemo} />
 
       {/* 16. Structural Footer */}

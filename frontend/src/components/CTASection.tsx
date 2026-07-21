@@ -22,15 +22,15 @@ export default function CTASection({ onOpenDemo }: CTASectionProps) {
           className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-brand-light/10 border border-brand-light/20 text-brand-accent text-xs font-bold"
         >
           <Sparkles className="w-3.5 h-3.5 text-brand-light animate-pulse" />
-          <span>Onboarding Imediato · Agende Hoje</span>
+          <span>Apresentação orientada à sua operação</span>
         </motion.div>
 
         <h2 className="text-3xl md:text-5xl font-display font-bold tracking-tight leading-[1.15]">
-          Transforme a gestão da sua equipe com a <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-emerald-300">Escala.io.</span>
+          Veja como organizar seus próximos turnos com a <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-emerald-300">Escala.io.</span>
         </h2>
         
         <p className="text-brand-soft/85 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
-          Agende uma apresentação comercial de 15 minutos com um de nossos consultores de food service e saiba como começar a reduzir seus custos com diaristas já no próximo final de semana.
+          Em uma conversa rápida, mostramos o fluxo completo e entendemos como sua equipe encontra, escala e acompanha freelancers hoje.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
@@ -53,9 +53,9 @@ export default function CTASection({ onOpenDemo }: CTASectionProps) {
 
         {/* trust banners */}
         <div className="pt-8 border-t border-white/10 flex flex-wrap justify-center items-center gap-6 text-[11px] text-brand-soft/65 font-bold">
-          <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-brand-accent" /> Blindagem trabalhista</span>
-          <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-brand-accent" /> Sem taxas de agência</span>
-          <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-brand-accent" /> SLA de preenchimento ágil</span>
+          <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-brand-accent" /> Fluxo completo do produto</span>
+          <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-brand-accent" /> Aplicado à sua rotina</span>
+          <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-brand-accent" /> Sem compromisso</span>
         </div>
       </div>
     </section>

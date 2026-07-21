@@ -21,22 +21,15 @@ import {
 
 export default function Features() {
   const list = [
-    { title: 'Cadastro Rápido', icon: UserPlus, desc: 'Onboarding 100% digital de empresas e diaristas com validação instantânea.' },
-    { title: 'Escalas Inteligentes', icon: CalendarDays, desc: 'Distribuição dinâmica de turnos evitando conflito de horários e furos.' },
+    { title: 'Cadastro de profissionais', icon: UserPlus, desc: 'Mantenha dados, funções, disponibilidade e histórico organizados em um só perfil.' },
+    { title: 'Agenda de escalas', icon: CalendarDays, desc: 'Visualize turnos abertos, candidatos, confirmações e status de cada profissional.' },
     { title: 'Gestão de Vagas', icon: Briefcase, desc: 'Publicação rápida de escalas especificando uniformes, horários e funções.' },
-    { title: 'Contratações em Lote', icon: UserCheck, desc: 'Aprovação de múltiplos diaristas qualificados para um mesmo turno em segundos.' },
-    { title: 'Filtros Avançados', icon: Workflow, desc: 'Busque diaristas por proximidade, nota, função ou tempo de experiência.' },
+    { title: 'Seleção em lote', icon: UserCheck, desc: 'Confirme vários profissionais para o mesmo turno sem repetir tarefas manuais.' },
+    { title: 'Filtros de candidatos', icon: Workflow, desc: 'Compare profissionais por função, proximidade, experiência, nota e histórico.' },
     { title: 'Avaliações de Turno', icon: Star, desc: 'Feedbacks bilaterais garantindo a melhoria constante do padrão de salão.' },
     { title: 'Documentos Digitais', icon: FileCheck, desc: 'Contratos, recibos, termos de prestação e declarações assinados em nuvem.' },
-    { title: 'Ranking de Profissionais', icon: TrendingUp, desc: 'Leaderboard local promovendo destaque aos diaristas mais bem avaliados.' },
-    { title: 'Chat Integrado', icon: MessageSquare, desc: 'Mensageria segura entre gerentes e diaristas alocados, sem misturar com WhatsApp pessoal.' },
-    { title: 'Notificações Push', icon: BellRing, desc: 'Disparos instantâneos de novos turnos disponíveis e confirmações de presença.' },
-    { title: 'Check-in por Mapa', icon: Map, desc: 'Validação eletrônica de presença por GPS, medindo tempo exato trabalhado.' },
-    { title: 'Relatórios Operacionais', icon: BarChart4, desc: 'Painéis completos de assiduidade, média de diárias e dados de produtividade.' },
-    { title: 'Dashboard BI', icon: LayoutDashboard, desc: 'Visão unificada das despesas operacionais para tomada de decisão estratégica.' },
-    { title: 'Controle de Custos', icon: Wallet, desc: 'Previsibilidade total de despesas estimadas por escala e por unidade.' },
-    { title: 'Integrações robustas', icon: Cpu, desc: 'Conexão nativa com sistemas ERP de restaurantes, WhatsApp corporativo e calendários.' },
-    { title: 'Automações Inteligentes', icon: Workflow, desc: 'Fluxos automáticos de convocações e regras de substituição em caso de imprevisto.' }
+    { title: 'Check-in e check-out', icon: Map, desc: 'Registre chegada e saída com data, horário e localização para conferir o turno.' },
+    { title: 'Controle de custos', icon: Wallet, desc: 'Acompanhe valores previstos, horas realizadas e pagamentos por unidade.' },
   ];
 
   return (
@@ -44,13 +37,13 @@ export default function Features() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center max-w-2xl mx-auto space-y-3 mb-16">
           <span className="text-xs font-bold uppercase tracking-wider text-brand-light bg-brand-soft px-3 py-1 rounded-full border border-brand-light/10 inline-block">
-            Módulos Robustos
+            O essencial para a operação
           </span>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-slate-900 tracking-tight">
-            Tecnologia de ponta a ponta.
+            Da vaga ao pagamento, sem perder o controle.
           </h2>
           <p className="text-slate-500 text-base">
-            O ecossistema completo de soluções da Escala.io foi planejado para digitalizar 100% da sua gestão operacional.
+            Recursos práticos para reduzir tarefas manuais e dar visibilidade ao gestor em cada etapa do turno.
           </p>
         </div>
 
