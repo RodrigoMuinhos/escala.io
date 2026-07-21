@@ -299,7 +299,7 @@ export default function PresentationSimulator({ isOpen, onClose }: PresentationS
                 <p className="text-[10px] text-slate-400 leading-snug">Fale com nosso suporte pelo WhatsApp.</p>
               </div>
               <a 
-                href="https://wa.me/5585999999999" 
+                href="https://wa.me/5585997254989" 
                 target="_blank" 
                 referrerPolicy="no-referrer"
                 className="w-9 h-9 rounded-full bg-[#25d366] hover:bg-[#20ba5a] text-white flex items-center justify-center shadow-lg hover:scale-105 transition-transform shrink-0"
@@ -1952,7 +1952,7 @@ export default function PresentationSimulator({ isOpen, onClose }: PresentationS
                         </div>
                         <div>
                           <label className="block text-[10px] text-slate-400 font-bold uppercase mb-1">Telefone</label>
-                          <input type="text" defaultValue="(85) 99999-9999" className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 focus:outline-none font-medium" />
+                          <input type="text" defaultValue="(85) 99725-4989" className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 focus:outline-none font-medium" />
                         </div>
                       </div>
 

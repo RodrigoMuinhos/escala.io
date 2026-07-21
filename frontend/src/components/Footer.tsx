@@ -77,8 +77,8 @@ export default function Footer({ onOpenDemo }: FooterProps) {
             </li>
             <li className="flex items-center gap-2">
               <Phone className="w-4 h-4 text-brand-light" />
-              <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors flex items-center gap-0.5">
-                (11) 99999-9999 (WhatsApp)
+              <a href="https://wa.me/5585997254989" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors flex items-center gap-0.5">
+                (85) 99725-4989 (WhatsApp)
                 <ArrowUpRight className="w-3 h-3 text-brand-accent" />
               </a>
             </li>
