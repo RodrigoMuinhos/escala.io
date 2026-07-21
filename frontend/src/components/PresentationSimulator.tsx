@@ -43,8 +43,8 @@ export default function PresentationSimulator({ isOpen, onClose }: PresentationS
     'dashboard' | 'vagas' | 'escalas' | 'diaristas' | 'contratacoes' | 'avaliacoes' | 'mensagens' | 'financeiro' | 'relatorios' | 'empresa' | 'configuracoes'
   >('dashboard');
   
-  // Toggle between operational view and investor review mode
-  const [isInvestorMode, setIsInvestorMode] = useState(false);
+  // Toggle between staffing status and financial control
+  const [isFinancialMode, setIsFinancialMode] = useState(false);
   
   // Interactive Simulation States
   const [showNotification, setShowNotification] = useState<string | null>(null);
@@ -442,11 +442,11 @@ export default function PresentationSimulator({ isOpen, onClose }: PresentationS
                     <div className="bg-white rounded-xl border border-emerald-200 p-0.5 flex">
                       <button
                         onClick={() => {
-                          setIsInvestorMode(false);
+                          setIsFinancialMode(false);
                           triggerToast('Modo de Visualização: Painel Operacional Ativo');
                         }}
                         className={`px-4 py-1.5 rounded-lg text-xs font-extrabold transition-all cursor-pointer ${
-                          !isInvestorMode 
+                          !isFinancialMode 
                             ? 'bg-[#00a266] text-white shadow-sm' 
                             : 'text-slate-500 hover:text-slate-900 bg-transparent'
                         }`}
@@ -455,22 +455,22 @@ export default function PresentationSimulator({ isOpen, onClose }: PresentationS
                       </button>
                       <button
                         onClick={() => {
-                          setIsInvestorMode(true);
-                          triggerToast('Modo de Visualização: Métricas de Lucro & Retorno Financeiro');
+                          setIsFinancialMode(true);
+                          triggerToast('Modo de Visualização: Custos e pagamentos da operação');
                         }}
                         className={`px-4 py-1.5 rounded-lg text-xs font-extrabold transition-all cursor-pointer ${
-                          isInvestorMode 
+                          isFinancialMode 
                             ? 'bg-[#00a266] text-white shadow-sm' 
                             : 'text-slate-500 hover:text-slate-900 bg-transparent'
                         }`}
                       >
-                        Visão Financeira (Retorno)
+                        Visão Financeira (Custos)
                       </button>
                     </div>
                   </div>
 
                   {/* Dynamic KPI Metrics Row (Changes based on selected mode) */}
-                  {!isInvestorMode ? (
+                  {!isFinancialMode ? (
                     /* High Fidelity Platform KPIs (Carolina M. Bistro View) */
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
                       {/* KPI 1 */}
@@ -530,7 +530,7 @@ export default function PresentationSimulator({ isOpen, onClose }: PresentationS
                       </div>
                     </div>
                   ) : (
-                    /* High Value M&A & ROI KPIs (Investor pitch view) */
+                    /* Financial indicators used in the restaurant operation */
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
                       {/* KPI 1 */}
                       <div className="bg-[#091a16] p-5 rounded-2xl border border-emerald-950 shadow-lg flex items-center gap-4">
@@ -538,10 +538,10 @@ export default function PresentationSimulator({ isOpen, onClose }: PresentationS
                           <Zap className="w-6 h-6" />
                         </div>
                         <div>
-                          <p className="text-[10px] text-emerald-400 font-bold uppercase tracking-wider">Retorno Financeiro (ROI)</p>
-                          <p className="text-2xl font-black text-white tracking-tight mt-0.5">4.2x ROI</p>
+                          <p className="text-[10px] text-emerald-400 font-bold uppercase tracking-wider">Gasto com extras no mês</p>
+                          <p className="text-2xl font-black text-white tracking-tight mt-0.5">R$ 18.730,50</p>
                           <span className="text-[10px] text-emerald-400 font-medium block mt-0.5">
-                            Média setorial food service
+                            142 diárias concluídas
                           </span>
                         </div>
                       </div>
@@ -552,10 +552,10 @@ export default function PresentationSimulator({ isOpen, onClose }: PresentationS
                           <ThumbsUp className="w-6 h-6" />
                         </div>
                         <div>
-                          <p className="text-[10px] text-emerald-400 font-bold uppercase tracking-wider">Presença (Fill-rate)</p>
-                          <p className="text-2xl font-black text-white tracking-tight mt-0.5">99.2%</p>
+                          <p className="text-[10px] text-emerald-400 font-bold uppercase tracking-wider">Custo médio por diária</p>
+                          <p className="text-2xl font-black text-white tracking-tight mt-0.5">R$ 131,90</p>
                           <span className="text-[10px] text-emerald-400 font-medium block mt-0.5">
-                            0 furos de escala este mês
+                            Considerando os turnos concluídos
                           </span>
                         </div>
                       </div>
@@ -566,10 +566,10 @@ export default function PresentationSimulator({ isOpen, onClose }: PresentationS
                           <AlertCircle className="w-6 h-6" />
                         </div>
                         <div>
-                          <p className="text-[10px] text-emerald-400 font-bold uppercase tracking-wider">Processos Evitados</p>
-                          <p className="text-2xl font-black text-white tracking-tight mt-0.5">R$ 48.900</p>
+                          <p className="text-[10px] text-emerald-400 font-bold uppercase tracking-wider">Pagamentos pendentes</p>
+                          <p className="text-2xl font-black text-white tracking-tight mt-0.5">R$ 2.460,00</p>
                           <span className="text-[10px] text-emerald-400 font-medium block mt-0.5">
-                            Segurança jurídica garantida
+                            18 diárias aguardando liberação
                           </span>
                         </div>
                       </div>
@@ -580,10 +580,10 @@ export default function PresentationSimulator({ isOpen, onClose }: PresentationS
                           <TrendingUp className="w-6 h-6" />
                         </div>
                         <div>
-                          <p className="text-[10px] text-emerald-400 font-bold uppercase tracking-wider">Aumento no Lucro</p>
-                          <p className="text-2xl font-black text-white tracking-tight mt-0.5">+14.2%</p>
+                          <p className="text-[10px] text-emerald-400 font-bold uppercase tracking-wider">Orçamento disponível</p>
+                          <p className="text-2xl font-black text-white tracking-tight mt-0.5">R$ 5.269,50</p>
                           <span className="text-[10px] text-emerald-400 font-medium block mt-0.5">
-                            Economia real com profissionais extras
+                            22% do limite mensal restante
                           </span>
                         </div>
                       </div>

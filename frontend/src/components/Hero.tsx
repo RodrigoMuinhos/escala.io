@@ -24,14 +24,14 @@ export default function Hero({ onOpenDemo, onOpenSimulator, onOpenProfessionalSi
   });
 
   return (
-    <section className="relative pt-32 pb-24 md:pt-40 md:pb-32 overflow-hidden bg-radial-gradient from-white to-slate-50" id="hero">
+    <section className="relative pt-28 pb-16 md:pt-32 md:pb-20 xl:pt-28 xl:pb-20 min-h-[min(900px,100vh)] flex items-center overflow-hidden bg-radial-gradient from-white to-slate-50" id="hero">
       {/* Decorative background grid and blurs */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#f1f5f9_1px,transparent_1px),linear-gradient(to_bottom,#f1f5f9_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-70" />
       <div className="absolute top-20 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-brand-soft rounded-full filter blur-3xl opacity-60 -z-10" />
 
-      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+      <div className="w-full max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 xl:gap-12 items-center">
         {/* Left Side: Copywriting */}
-        <div className="lg:col-span-6 space-y-8 z-10">
+        <div className="lg:col-span-6 xl:col-span-6 space-y-6 z-10">
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
@@ -46,7 +46,7 @@ export default function Hero({ onOpenDemo, onOpenSimulator, onOpenProfessionalSi
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-4xl md:text-5xl xl:text-6xl font-display font-bold text-slate-900 leading-[1.1] tracking-tight"
+            className="text-4xl md:text-5xl xl:text-[3.35rem] 2xl:text-6xl font-display font-bold text-slate-900 leading-[1.08] tracking-tight max-w-2xl"
           >
             Encontre e gerencie <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-dark to-brand-light">freelancers para diferentes funções, setores e demandas</span> da sua operação.
           </motion.h1>
@@ -55,7 +55,7 @@ export default function Hero({ onOpenDemo, onOpenSimulator, onOpenProfessionalSi
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-slate-600 text-base md:text-lg leading-relaxed max-w-xl space-y-3"
+            className="text-slate-600 text-base xl:text-[1.05rem] leading-relaxed max-w-2xl space-y-2.5"
           >
             <p>
               A Escala.io ajuda restaurantes a encontrar, contratar e organizar profissionais freelancers de forma simples e rápida.
@@ -73,7 +73,7 @@ export default function Hero({ onOpenDemo, onOpenSimulator, onOpenProfessionalSi
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="flex flex-col gap-4 max-w-xl"
+            className="flex flex-col gap-3 max-w-2xl"
           >
             <button
               onClick={onOpenDemo}
@@ -110,7 +110,7 @@ export default function Hero({ onOpenDemo, onOpenSimulator, onOpenProfessionalSi
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.4 }}
-            className="pt-8 border-t border-slate-100 grid grid-cols-2 md:grid-cols-4 gap-6"
+            className="pt-5 border-t border-slate-100 grid grid-cols-2 md:grid-cols-4 gap-4"
           >
             <div>
               <div className="text-base font-display font-bold text-slate-900">Publicar</div>
@@ -135,7 +135,7 @@ export default function Hero({ onOpenDemo, onOpenSimulator, onOpenProfessionalSi
         </div>
 
         {/* Right Side: Interactive Laptop & Mobile Device Showcase */}
-        <div className="lg:col-span-6 relative flex justify-center items-center h-[520px] lg:h-[600px] w-full" id="hero-mockups-container">
+        <div className="lg:col-span-6 xl:col-span-6 relative flex justify-center items-center h-[500px] lg:h-[540px] xl:h-[560px] w-full" id="hero-mockups-container">
           {/* Base Blur Accent */}
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[420px] h-[420px] bg-brand-light/10 rounded-full filter blur-2xl opacity-70 -z-10" />
 

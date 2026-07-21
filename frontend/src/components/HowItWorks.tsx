@@ -82,9 +82,9 @@ export default function HowItWorks() {
   ];
 
   return (
-    <section className="py-24 bg-white border-b border-slate-100" id="como-funciona">
+    <section className="py-16 md:py-20 bg-white border-b border-slate-100" id="como-funciona">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-16">
+        <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-10 md:mb-12">
           <div className="space-y-3">
             <span className="text-xs font-bold uppercase tracking-wider text-brand-light bg-brand-soft px-3 py-1 rounded-full border border-brand-light/10">
               Fluxo Completo
@@ -98,9 +98,9 @@ export default function HowItWorks() {
           </div>
         </div>
 
-        {/* Horizontal scroll timeline on desktop / Vertical on mobile */}
-        <div className="relative overflow-x-auto pb-8 pt-4 hide-scrollbar -mx-6 px-6 lg:mx-0 lg:px-0">
-          <div className="flex flex-col lg:flex-row gap-6 lg:gap-4 min-w-max lg:min-w-0 lg:grid lg:grid-cols-5 xl:grid-cols-9">
+        {/* Readable grid on desktop; stacked cards on smaller screens */}
+        <div className="relative pt-2">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4 xl:gap-5">
             {steps.map((item, idx) => (
               <motion.div
                 key={item.step}
@@ -108,11 +108,11 @@ export default function HowItWorks() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: idx * 0.05 }}
-                className="w-full max-w-[260px] lg:max-w-none bg-slate-50 rounded-2xl p-5 border border-slate-100 relative group hover:border-slate-300 hover:bg-white hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+                className="w-full min-h-[210px] bg-slate-50 rounded-2xl p-5 border border-slate-100 relative group hover:border-slate-300 hover:bg-white hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
               >
                 {/* Connection arrows on desktop */}
-                {idx < steps.length - 1 && (
-                  <div className="hidden xl:block absolute top-[36px] -right-[12px] translate-x-1/2 z-10 text-slate-300 group-hover:text-brand-light transition-colors">
+                {idx < steps.length - 1 && idx !== 4 && (
+                  <div className="hidden xl:block absolute top-[36px] -right-[13px] translate-x-1/2 z-10 text-slate-300 group-hover:text-brand-light transition-colors">
                     <ChevronRight className="w-5 h-5" />
                   </div>
                 )}
@@ -127,7 +127,7 @@ export default function HowItWorks() {
                     </span>
                   </div>
 
-                  <h3 className="text-sm font-bold text-slate-950 mb-1.5 group-hover:text-brand-dark transition-colors truncate">
+                  <h3 className="text-sm font-bold text-slate-950 mb-1.5 group-hover:text-brand-dark transition-colors">
                     {item.title}
                   </h3>
                   <p className="text-slate-500 text-[11px] leading-relaxed">
@@ -146,12 +146,6 @@ export default function HowItWorks() {
           </div>
         </div>
 
-        {/* Scroll Helper Note */}
-        <div className="mt-4 text-center lg:hidden">
-          <span className="inline-flex items-center gap-1.5 text-xs text-slate-400 font-medium">
-            ← Arraste para o lado para ver o fluxo completo →
-          </span>
-        </div>
       </div>
     </section>
   );
